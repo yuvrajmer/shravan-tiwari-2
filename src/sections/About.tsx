@@ -1,7 +1,6 @@
 import { motion, useScroll, useTransform } from 'framer-motion'
 import { useRef } from 'react'
 import { ASSETS } from '../assets/registry'
-import { Chapters } from '../components/Chapters'
 import { Craft } from '../components/Craft'
 import { FilmStrip } from '../components/FilmStrip'
 import { CountUp } from '../components/CountUp'
